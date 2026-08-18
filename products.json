@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "name": "Notebook Dev Pro",
+    "price": 4599.90,
+    "description": "Notebook com processador Ryzen 7, 16GB de RAM, SSD de 512GB e tela Full HD. Ideal para programação, estudos e trabalho."
+  },
+  {
+    "id": 2,
+    "name": "Notebook Gamer X",
+    "price": 5999.90,
+    "description": "Notebook com processador Ryzen 7, 16GB de RAM, SSD de 1TB e placa de vídeo RTX 4060. Ideal para jogos e tarefas pesadas."
+  },
+  {
+    "id": 3,
+    "name": "Monitor UltraView 27",
+    "price": 1499.90,
+    "description": "Monitor de 27 polegadas, resolução QHD, painel IPS e taxa de atualização de 165Hz. Indicado para produtividade e jogos."
+  },
+  {
+    "id": 4,
+    "name": "Teclado Mechanical Pro",
+    "price": 399.90,
+    "description": "Teclado mecânico com switches táteis, iluminação RGB e layout ABNT2. Ideal para digitação e programação."
+  },
+  {
+    "id": 5,
+    "name": "Mouse Precision",
+    "price": 249.90,
+    "description": "Mouse ergonômico sem fio com sensor de alta precisão, conexão Bluetooth e bateria recarregável."
+  },
+  {
+    "id": 6,
+    "name": "Headset Immersion",
+    "price": 349.90,
+    "description": "Headset com microfone removível, som surround e cancelamento passivo de ruído. Indicado para jogos, reuniões e chamadas."
+  }
+]
