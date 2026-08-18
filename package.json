@@ -4,7 +4,7 @@
   "description": "Chatbot de atendimento para uma loja fictícia de produtos de tecnologia, usando Node.js, Express e a API da Groq.",
   "main": "server.js",
   "scripts": {
-    "start": "node server.js"
+    "start": "node --env-file=.env server.js"
   },
   "dependencies": {
     "express": "^4.19.2"
